@@ -1,0 +1,24 @@
+{
+  "GOV-1001": {
+    "name": "Rajesh Kumar",
+    "badge_no": "DL-4521",
+    "department": "Traffic Police",
+    "designation": "Sub-Inspector",
+    "photo": "faces/GOV-1001.jpg",
+    "valid": true
+  },
+  "GOV-1002": {
+    "name": "Anita Sharma",
+    "badge_no": "DL-3387",
+    "department": "Cyber Crime Cell",
+    "designation": "Inspector",
+    "valid": true
+  },
+  "GOV-1003": {
+    "name": "Vikram Singh",
+    "badge_no": "DL-9012",
+    "department": "Traffic Police",
+    "designation": "Constable",
+    "valid": true
+  }
+}

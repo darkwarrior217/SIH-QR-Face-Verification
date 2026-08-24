@@ -1,0 +1,15 @@
+# Python environments and generated caches
+venv/
+__pycache__/
+*.py[cod]
+
+# Local biometric demo assets and downloaded model files
+faces/
+models/
+*.jpeg
+*.jpg
+
+# OS/editor files
+.vscode/
+.DS_Store
+Thumbs.db
